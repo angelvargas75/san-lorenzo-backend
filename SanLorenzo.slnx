@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SanLorenzo.Api/SanLorenzo.Api.csproj" />
+    <Project Path="src/SanLorenzo.Application/SanLorenzo.Application.csproj" />
+    <Project Path="src/SanLorenzo.Domain/SanLorenzo.Domain.csproj" />
+    <Project Path="src/SanLorenzo.Infrastructure/SanLorenzo.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SanLorenzo.Tests/SanLorenzo.Tests.csproj" />
+  </Folder>
+</Solution>
