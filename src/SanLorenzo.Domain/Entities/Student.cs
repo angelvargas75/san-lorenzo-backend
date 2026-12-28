@@ -1,7 +1,7 @@
-namespace SanLorenzo.Domain.Entities;
+﻿namespace SanLorenzo.Domain.Entities;
 
 /// <summary>
-/// El alumno pertenece a un grado y secci�n (ej. "3ro" / "A").
+/// El alumno pertenece a un grado y sección (ej. "3ro" / "A").
 /// Sus cursos son los Course con el mismo GradeLevel y Section.
 /// </summary>
 public class Student

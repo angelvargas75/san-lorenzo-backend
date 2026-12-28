@@ -1,4 +1,4 @@
-namespace SanLorenzo.Domain.Entities;
+﻿namespace SanLorenzo.Domain.Entities;
 
 public class BehaviorReport
 {

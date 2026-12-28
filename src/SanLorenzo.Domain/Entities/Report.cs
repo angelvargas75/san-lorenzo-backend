@@ -1,4 +1,4 @@
-namespace SanLorenzo.Domain.Entities;
+﻿namespace SanLorenzo.Domain.Entities;
 
 /// <summary>
 /// Reporte de promedios generado por el coordinador. Solo se guardan los filtros;

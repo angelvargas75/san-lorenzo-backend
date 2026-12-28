@@ -1,10 +1,10 @@
-using SanLorenzo.Domain.Common;
+ï»¿using SanLorenzo.Domain.Common;
 
 namespace SanLorenzo.Domain.Entities;
 
 /// <summary>
 /// Notas de un alumno en un curso y periodo, en escala vigesimal (0 a 20).
-/// Las notas solo se cambian con SetScores, así el promedio nunca queda desactualizado.
+/// Las notas solo se cambian con SetScores, asÃ­ el promedio nunca queda desactualizado.
 /// </summary>
 public class Grade
 {
@@ -26,7 +26,7 @@ public class Grade
     public Student Student { get; private set; } = null!;
     public Course Course { get; private set; } = null!;
 
-    // Constructor vacío que usa EF Core al leer de la base de datos.
+    // Constructor vacÃ­o que usa EF Core al leer de la base de datos.
     private Grade() { }
 
     public Grade(int studentId, int courseId, string term)

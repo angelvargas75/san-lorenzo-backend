@@ -1,11 +1,11 @@
-namespace SanLorenzo.Domain.Entities;
+﻿namespace SanLorenzo.Domain.Entities;
 
 public class ScheduleSlot
 {
     public int Id { get; set; }
 
     /// <summary>
-    /// System.DayOfWeek usa 0 = domingo ... 6 = s�bado,
+    /// System.DayOfWeek usa 0 = domingo ... 6 = sábado,
     /// igual que Date.getDay() en JavaScript.
     /// </summary>
     public DayOfWeek DayOfWeek { get; set; }

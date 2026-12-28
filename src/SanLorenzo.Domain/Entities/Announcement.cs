@@ -1,6 +1,6 @@
-namespace SanLorenzo.Domain.Entities;
+﻿namespace SanLorenzo.Domain.Entities;
 
-/// <summary>Comunicado que un docente env�a a sus alumnos.</summary>
+/// <summary>Comunicado que un docente envía a sus alumnos.</summary>
 public class Announcement
 {
     public int Id { get; set; }

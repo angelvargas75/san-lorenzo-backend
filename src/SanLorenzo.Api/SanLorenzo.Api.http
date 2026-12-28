@@ -1,6 +1,0 @@
-@SanLorenzo.Api_HostAddress = http://localhost:5286
-
-GET {{SanLorenzo.Api_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###

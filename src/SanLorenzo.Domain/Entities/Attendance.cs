@@ -1,4 +1,4 @@
-namespace SanLorenzo.Domain.Entities;
+﻿namespace SanLorenzo.Domain.Entities;
 
 /// <summary>Un registro por alumno, curso y fecha.</summary>
 public class Attendance

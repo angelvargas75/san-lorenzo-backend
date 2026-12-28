@@ -1,9 +1,9 @@
-using SanLorenzo.Domain.Enums;
+ï»¿using SanLorenzo.Domain.Enums;
 
 namespace SanLorenzo.Domain.Entities;
 
 /// <summary>
-/// Cuenta de acceso. Está separada de Teacher y Student (los datos académicos)
+/// Cuenta de acceso. EstÃ¡ separada de Teacher y Student (los datos acadÃ©micos)
 /// para poder desactivar una cuenta sin borrar el historial de la persona.
 /// </summary>
 public class User
@@ -19,7 +19,7 @@ public class User
     public bool EmailNotifications { get; set; }
     public bool AppNotifications { get; set; }
 
-    // Perfil asociado según el rol. El coordinador no tiene ninguno.
+    // Perfil asociado segÃºn el rol. El coordinador no tiene ninguno.
     public int? TeacherId { get; set; }
     public Teacher? Teacher { get; set; }
 

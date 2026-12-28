@@ -1,4 +1,4 @@
-namespace SanLorenzo.Domain.Entities;
+﻿namespace SanLorenzo.Domain.Entities;
 
 public class Course
 {
@@ -7,7 +7,7 @@ public class Course
     public string GradeLevel { get; set; } = string.Empty;
     public string Section { get; set; } = string.Empty;
     public string Color { get; set; } = string.Empty;      // "#3B82F6"
-    public string? ScheduleText { get; set; }              // "Lun y Mi� 08:00-09:00"
+    public string? ScheduleText { get; set; }              // "Lun y Mié 08:00-09:00"
 
     public int TeacherId { get; set; }
     public Teacher Teacher { get; set; } = null!;

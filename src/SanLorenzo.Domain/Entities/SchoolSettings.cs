@@ -1,6 +1,6 @@
-namespace SanLorenzo.Domain.Entities;
+﻿namespace SanLorenzo.Domain.Entities;
 
-/// <summary>Configuraci�n del colegio. Siempre existe una sola fila, con Id = 1.</summary>
+/// <summary>Configuración del colegio. Siempre existe una sola fila, con Id = 1.</summary>
 public class SchoolSettings
 {
     public const int SingletonId = 1;

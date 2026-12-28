@@ -1,4 +1,4 @@
-using SanLorenzo.Domain.Enums;
+﻿using SanLorenzo.Domain.Enums;
 
 namespace SanLorenzo.Domain.Entities;
 

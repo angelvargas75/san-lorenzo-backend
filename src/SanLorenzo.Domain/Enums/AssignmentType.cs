@@ -1,3 +1,3 @@
-namespace SanLorenzo.Domain.Enums;
+﻿namespace SanLorenzo.Domain.Enums;
 
 public enum AssignmentType { Task, Exam }
